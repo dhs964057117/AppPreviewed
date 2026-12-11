@@ -27,20 +27,62 @@
     <meta property="og:description" content="Easily design and generate high-converting screenshots and mockups for your App Store and Google Play listings." />
     <meta property="og:image" content="https://preview.suanss.com/preview.png" /> <!-- 建议替换为一张 1200x630 的真实应用预览图 URL -->
 
-    <!-- 3. Twitter Cards (用于 Twitter 分享优化) -->
-    <meta property="twitter:card" content="summary_large_image" />
-    <meta property="twitter:url" content="https://preview.suanss.com/" />
-    <meta property="twitter:title" content="AppPreviewed - Create Stunning App Store Mockups" />
-    <meta property="twitter:description" content="Easily design and generate high-converting screenshots and mockups for your App Store and Google Play listings." />
-    <meta property="twitter:image" content="https://preview.suanss.com/preview.png" /> <!-- 建议替换为真实的预览图 -->
+    <!-- 3. Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://preview.suanss.com/" />
+    <meta name="twitter:title" content="AppPreviewed - App Store &amp; Google Play Screenshot Mockup Generator" />
+    <meta name="twitter:description" content="Design high-converting App Store and Google Play screenshots in your browser. Device frames, multi-device canvases, headlines, and instant PNG/JPEG export." />
+    <meta name="twitter:image" content="https://preview.suanss.com/preview.png" />
 
-    <!-- 4. Google AdSense 广告脚本 -->
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1351402912518551"
-     crossorigin="anonymous"></script>
+    <!-- AdSense account ownership verification (ad scripts kept disabled until domain review passes) -->
+    <meta name="google-adsense-account" content="ca-pub-1351402912518551" />
 
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "AppPreviewed",
+        "alternateName": "Store ScreenStudio",
+        "url": "https://preview.suanss.com/",
+        "applicationCategory": "DesignApplication",
+        "operatingSystem": "Web",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "description": "Free browser-based App Store and Google Play screenshot mockup studio for iOS and Android developers. Runs locally with device bezels, gradient backdrops, captions, and PNG/JPEG export.",
+        "publisher": {
+          "@type": "Organization",
+          "name": "SuanSuan",
+          "url": "https://suanss.com/"
+        }
+      }
+    </script>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <main style="max-width:960px;margin:0 auto;padding:48px 24px;color:#f8fafc;font-family:Inter,-apple-system,BlinkMacSystemFont,sans-serif;line-height:1.65;">
+        <header style="margin-bottom:32px;border-bottom:1px solid rgba(255,255,255,0.1);padding-bottom:24px;">
+          <p style="margin:0 0 8px;color:#94a3b8;font-size:14px;"><a href="https://suanss.com/" style="color:#a5b4fc;text-decoration:none;">SuanSuan Studio</a> / AppPreviewed</p>
+          <h1 style="margin:0 0 12px;font-size:36px;line-height:1.2;">AppPreviewed — App Store &amp; Google Play Screenshot Mockup Generator</h1>
+          <p style="margin:0;color:#cbd5e1;font-size:18px;">Create crisp, high-converting iOS App Store and Google Play Store screenshots directly in your browser. Everything renders locally with zero uploads.</p>
+        </header>
+        <section style="margin-bottom:28px;">
+          <h2 style="font-size:22px;margin:0 0 12px;">Built for Mobile App Release Workflows</h2>
+          <p>AppPreviewed streamlines store listing preparation by combining preset store canvas dimensions, realistic iPhone and Android device frames, customizable gradient backgrounds, multi-language marketing captions, and one-click high-resolution JPEG/PNG export.</p>
+          <ul>
+            <li><strong>App Store &amp; Play Store Presets:</strong> Export exact pixel sizes for iPhone 6.9&quot;, 6.7&quot;, 6.5&quot;, iPad 13&quot;, and Google Play phone/tablet showcases.</li>
+            <li><strong>100% Client-Side Privacy:</strong> Your unreleased app screenshots never leave your device or touch third-party servers.</li>
+            <li><strong>Multi-Device Composition:</strong> Arrange angled frames, badges, stickers, and bold typography with bilingual English/Chinese interface support.</li>
+          </ul>
+        </section>
+        <section style="margin-bottom:28px;">
+          <h2 style="font-size:22px;margin:0 0 12px;">Companion Developer Tools</h2>
+          <p>Explore more privacy-first utilities and mobile apps from <a href="https://suanss.com/" style="color:#a5b4fc;">SuanSuan Home</a>, including <a href="https://imagetools.suanss.com/" style="color:#a5b4fc;">CutImage batch image compressor</a>, <a href="https://json.suanss.com/" style="color:#a5b4fc;">DevTools JSON formatter</a>, and <a href="https://testflight.suanss.com/" style="color:#a5b4fc;">TestFlight Google Play closed testing platform</a>.</p>
+        </section>
+      </main>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

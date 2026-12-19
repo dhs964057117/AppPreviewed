@@ -36,7 +36,51 @@ body {
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  overflow: hidden; /* App should fill the screen and manage its own scroll if needed */
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+.studio-docs {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 48px 24px 64px;
+  border-top: 1px solid var(--border-color);
+  color: var(--text-main);
+}
+
+.studio-docs h2 {
+  font-family: var(--font-display);
+  font-size: 24px;
+  margin: 0 0 12px;
+}
+
+.studio-docs h3 {
+  font-size: 16px;
+  margin: 0 0 6px;
+}
+
+.studio-docs p, .studio-docs li {
+  color: var(--text-muted);
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.studio-docs a {
+  color: #a5b4fc;
+}
+
+.studio-docs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin: 24px 0;
+}
+
+.studio-doc-card {
+  background: rgba(18, 20, 24, 0.72);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 18px;
 }
 
 /* Glassmorphism utilities */
